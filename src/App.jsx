@@ -152,12 +152,13 @@ Type any command to explore my portfolio.`,
   },
   {
     number: "02",
-    name: "Resume Skill Extractor",
-    category: "NLP / ARTIFICIAL INTELLIGENCE",
+    name: "Automated CI/CD Pipeline for RAG Q&A Application",
+    category: "DEVOPS / GENERATIVE AI",
     description:
-      "An intelligent resume analysis system that extracts technical skills and helps match candidate profiles with job requirements.",
-    tech: ["Python", "NLP", "Machine Learning"],
-    status: "Project"
+      "A CI/CD project focused on automating the build, testing and deployment workflow of a Retrieval-Agumented Generation Q&A application.",
+    tech: ["Python", "Docker", "GitHub Actions", "Terraform"," AWS","Linux"],
+    status: "Project",
+    github: "https://github.com/mayur-445/rag-cicd-pipeline"
   },
   {
     number: "03",
@@ -336,6 +337,16 @@ Type any command to explore my portfolio.`,
 
         <div className="project-link">
           <span>PROJECT SHOWCASE</span>
+
+          {project.github && (<a
+            href={project.github}
+            target="_blank"
+            rel="noreferrer"
+            style={{ color: "#39ef91", textDecoration: "none" }}
+          >
+            VIEW GITHUB 
+          </a>
+          )}
           <span>↗️</span>
         </div>
 
